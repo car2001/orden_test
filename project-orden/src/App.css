@@ -1,0 +1,70 @@
+#root {
+  width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+
+.orden-form{
+  max-width: 800px;
+  margin: auto;
+}
+
+.orden-form p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.orden-form .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.orden-form .form-grid label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.orden-form .form-grid select, input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.orden-form .form-grid textarea {
+  grid-column: span 2;
+  min-height: 100px;
+}
+
+.buttons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.btn-cancel {
+  background-color: transparent;
+  border:  1px solid #8da683;
+}
+
+.btn-cancel:hover {
+  background-color: #f1f5f1;
+}
+
+.btn-save {
+  background-color: #8da683;
+  border:  1px solid #ddd;
+}
+
+.btn-save:hover {
+  background-color: #206904;
+  color: #fff;
+}
+
